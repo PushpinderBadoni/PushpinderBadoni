@@ -2,11 +2,11 @@
   <img src="assets/banner.png" alt="Software architecture diagram connecting application, data, and cloud systems" width="100%">
 </picture>
 
-<picture>
-  <img src="assets/me.jpeg" alt="Software architecture diagram connecting application, data, and cloud systems" width="100%">
-</picture>
-
 # Pushpinder Badoni
+
+<picture>
+  <img src="assets/me.jpeg" alt="Software architecture diagram connecting application, data, and cloud systems" width="30%">
+</picture>
 
 **Software Developer | Backend & Full-Stack Engineering | Cloud & AI Automation**
 
