@@ -1,6 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="Software architecture diagram connecting application, data, and cloud systems" width="100%">
+  <img src="assets/banner.png" alt="Software architecture diagram connecting application, data, and cloud systems" width="100%">
+</picture>
+
+<picture>
+  <img src="assets/banner.png" alt="Software architecture diagram connecting application, data, and cloud systems" width="100%">
 </picture>
 
 # Pushpinder Badoni
